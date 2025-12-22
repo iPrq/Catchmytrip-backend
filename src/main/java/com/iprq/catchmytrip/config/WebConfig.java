@@ -14,7 +14,13 @@ public class WebConfig {
             @Override
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/api/**")
-                        .allowedOrigins("http://localhost:5050", "http://127.0.0.1:5050")
+                    .allowedOrigins(
+                        "http://localhost:5050",
+                        "http://127.0.0.1:5050",
+                        "http://localhost:5173",
+                        "http://127.0.0.1:5173",
+                        "https://gonow-booking-yahi.vercel.app"
+                    )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
                         .allowCredentials(false);
