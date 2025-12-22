@@ -29,7 +29,7 @@ public class AuthService {
                 generateUserId(),
                 resolveName(credentials),
                 credentials.email(),
-                credentials.password() // Note: plain text for demo only
+                credentials.password()
         ));
         return issueToken(toUser(account));
     }
