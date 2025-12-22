@@ -19,7 +19,8 @@ public class WebConfig {
                         "http://127.0.0.1:5050",
                         "http://localhost:5173",
                         "http://127.0.0.1:5173",
-                        "https://gonow-booking-yahi.vercel.app"
+                        "https://gonow-booking-yahi.vercel.app",
+                        "https://gonow-booking.vercel.app"
                     )
                         .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                         .allowedHeaders("*")
